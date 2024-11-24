@@ -1,5 +1,3 @@
-# Portfolio Analytics Calculation Engine Wiki
-
 ## Overview
 
 The **Portfolio Analytics Calculation Engine** is a modular, YAML-based tool for computing portfolio analytics. Designed for flexibility and efficiency, the engine processes data based on YAML configuration files and integrates with a web interface powered by Dash. The project leverages **Polars** for data manipulation and supports documentation generation via **Sphinx**. A local LLM is utilized to create schema-compliant YAML files dynamically, which the engine processes for analytics computation.
